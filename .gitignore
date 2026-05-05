@@ -1,0 +1,33 @@
+# Arquivos compilados (C)
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dll
+
+# Arquivos de build
+build/
+bin/
+obj/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.cache
+
+# Core dumps
+core
+*.core
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Configurações do VS Code
+.vscode/
+
+# Se quiser manter algumas configs do VS Code (opcional)
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
